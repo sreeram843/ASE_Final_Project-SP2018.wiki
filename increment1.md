@@ -94,7 +94,7 @@ The burndown charts showing the stories and time estimate for each iteration are
 
 ### login wireframe:
 
-![](https://github.com/sreeram843/ASE_Final_Project-SP2018/blob/master/docummentation/login%20wireframe.png
+![](https://github.com/sreeram843/ASE_Final_Project-SP2018/blob/master/docummentation/login%20wireframe.png)
 
 ### register wireframe
 
