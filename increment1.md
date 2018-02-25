@@ -99,9 +99,10 @@ Detailed Design of Features
 Wireframes
  
 Figure 1: Register Activity
- 
-Figure 2: Login Acitivity
 
+ ![](https://github.com/sreeram843/ASE_Final_Project-SP2018/blob/master/Documentation/Registration%20page.png)
+Figure 2: Login Acitivity
+![](https://github.com/sreeram843/ASE_Final_Project-SP2018/blob/master/Documentation/Home%20page.png)
 
 
 
