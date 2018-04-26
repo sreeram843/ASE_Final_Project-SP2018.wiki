@@ -4,23 +4,36 @@ Team 6:
 **Member’s Contribution :**
 
 Member 1: 
-Name : Mentey,Satya Venkata Ranga Janaki Sriram
+
+Name : Mentey,Satya Venkata Ranga Janaki Sriram 
+
 Contribution : 25%  : Worked on identifying objects. 
+
 Class id : 20
 
 Member 2: 
+
 Name : Chithari Amarvathi Rajiv Varma.
+
 Contrbution : 25% : Worked on image processing to detect geometric figures and displaying formula on top of the figure. 
+
 Class ID : 4
 
+
 Member 3: 
+
 Name :Sandeep Nukala
+
 Contribution : 25% - Worked on filtering out the noises in the image and open cv library.
+
 Class ID : 23
 
 Member 4:
+
 Name : Sirisha Pandala 
+
 Contribution : 25% - worked on merging threshold images together .
+
 Class ID : 24
 
 For Increment 3 , We have worked on detecting geometric figures and displaying the formula with respective to that figure. We made use of the Open CV library to detect geometric figures.
