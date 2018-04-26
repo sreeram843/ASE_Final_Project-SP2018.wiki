@@ -26,17 +26,18 @@ For Increment 3 , We have worked on detecting geometric figures and displaying t
 ## Open CV library :
 	OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. The library has more than 2500 optimized algorithms, which includes a comprehensive set of both classic and state-of-the-art computer vision and machine learning algorithms. These algorithms can be used to detect and recognize faces, identify objects, classify human actions in videos, track camera movements, track moving objects, extract 3D models of objects.
 ## Steps to Detect object :
-Capturing image and performing upscaling and downscaling .
 
-Applying canny for edge detection. 
+1.Capturing image and performing upscaling and downscaling .
 
-Finding the contours and store them in an array.
+2.Applying canny for edge detection. 
 
-Approximating to a polygon curve.
+3.Finding the contours and store them in an array.
 
-Depending on the vertices , label the formula. 
+4.Approximating to a polygon curve.
 
+5.Depending on the vertices , label the formula. 
 
+## Output for Increment :
 
 ![](https://github.com/varma1096/ASE-/blob/master/IMG_4117.JPG)
 
