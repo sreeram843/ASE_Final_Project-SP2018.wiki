@@ -39,6 +39,10 @@ For Increment 3 , We have worked on detecting geometric figures and displaying t
 
 5.Depending on the vertices , label the formula. 
 
+### Sample Code : 
+
+![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(187).png)
+
 ## Output for Increment :
 
 ![](https://github.com/varma1096/ASE-/blob/master/IMG_4117.JPG)
