@@ -1,7 +1,33 @@
+Team 6:
+Member’s Contribution : 
 
-I.	INTRODUCTION
+Member 1: 
+Name : Mentey,Satya Venkata Ranga Janaki Sriram
+Contribution : 25%  : Worked on identifying objects. 
+Class id : 20
 
-           The primary objective of our project is to scan the input to recognize mathematical expressions , identify geometric figures to display the formula with respective to that figure and also plot 2D and 3D graphs by giving the input values. Initially, for recognizing mathematical expressions, we used Optical character Recognition API which converts a picture of text into text itself. And for the Geometric figures and plotting graphs, Open CV library’s algorithms were used.
+Member 2: 
+Name : Chithari Amarvathi Rajiv Varma.
+Contrbution : 25% : Worked on image processing to detect geometric figures and displaying formula on top of the figure. 
+Class ID : 4
+
+Member 3: 
+Name :Sandeep Nukala
+Contribution : 25% - Worked on filtering out the noises in the image and open cv library.
+Class ID : 23
+
+Member 4:
+Name : Sirisha Pandala 
+Contribution : 25% - worked on merging threshold images together .
+Class ID : 24
+
+For Increment 3 , We have worked on detecting geometric figures and displaying the formula with respective to that figure. We made use of the Open CV library to detect geometric figures.
+
+## Open CV library :
+	OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. The library has more than 2500 optimized algorithms, which includes a comprehensive set of both classic and state-of-the-art computer vision and machine learning algorithms. These algorithms can be used to detect and recognize faces, identify objects, classify human actions in videos, track camera movements, track moving objects, extract 3D models of objects.
+
+
+
 
 ![](https://github.com/varma1096/ASE-/blob/master/IMG_4117.JPG)
 
@@ -11,21 +37,3 @@ I.	INTRODUCTION
 
 
 ![](https://github.com/varma1096/ASE-/blob/master/IMG_4120.JPG)
-Some of the system features are:
-•	Input:
-
-o	Basic mathematical expressions.
-o	Geometric figures.
-o	Input values to plot graph.
-•	Output:
-
-o	Results for the given expression.
-o	Displaying the formula on top of the figure.
-o	Graph generation.
-
-
-![](https://drive.google.com/open?id=1GQm0VG7db6oiiGwEdzfL0NIy5-OoAIr_)
-
-![](https://drive.google.com/open?id=1jmhixkmAXdMsuMfvfGhMhuSCDJUjPtCK)
-
-![](https://drive.google.com/open?id=1Avl5tqCQGUrTgjTfQNJy41YMbbLKeZnH)
