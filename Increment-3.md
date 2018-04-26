@@ -1,7 +1,8 @@
 Team 6:
-Member’s Contribution : 
+**Member’s Contribution : **
 
 Member 1: 
+
 Name : Mentey,Satya Venkata Ranga Janaki Sriram
 Contribution : 25%  : Worked on identifying objects. 
 Class id : 20
