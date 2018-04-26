@@ -41,6 +41,8 @@ For Increment 3 , We have worked on detecting geometric figures and displaying t
 
 ### Sample Code : 
 
+Code showing the conditions i.e number of vertices and displaying the result according to the number of vertices and the label is displayed on top of the figure.
+
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(187).png)
 
 ## Output for Increment :
