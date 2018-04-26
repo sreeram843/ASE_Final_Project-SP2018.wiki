@@ -3,7 +3,7 @@ Team 6:
 
 **Member’s Contribution :**
 
-Member 1: 
+**Member 1: **
 
 Name : Mentey,Satya Venkata Ranga Janaki Sriram 
 
@@ -11,7 +11,7 @@ Contribution : 25%  : Worked on identifying objects.
 
 Class id : 20
 
-Member 2: 
+**Member 2: **
 
 Name : Chithari Amarvathi Rajiv Varma.
 
@@ -20,7 +20,7 @@ Contrbution : 25% : Worked on image processing to detect geometric figures and d
 Class ID : 4
 
 
-Member 3: 
+**Member 3: **
 
 Name :Sandeep Nukala
 
@@ -28,7 +28,7 @@ Contribution : 25% - Worked on filtering out the noises in the image and open cv
 
 Class ID : 23
 
-Member 4:
+**Member 4:**
 
 Name : Sirisha Pandala 
 
